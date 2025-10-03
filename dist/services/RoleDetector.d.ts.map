@@ -1,0 +1,1 @@
+{"version":3,"file":"RoleDetector.d.ts","sourceRoot":"","sources":["../../src/services/RoleDetector.ts"],"names":[],"mappings":"AAAA,qBAAa,YAAY;IACvB,OAAO,CAAC,QAAQ,CAAC,YAAY,CAG1B;;IA6CH,UAAU,CAAC,KAAK,EAAE,MAAM,GAAG;QAAE,MAAM,EAAE,OAAO,CAAC;QAAC,IAAI,EAAE,MAAM,GAAG,IAAI,CAAA;KAAE;CA6BpE"}
